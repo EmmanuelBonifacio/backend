@@ -7,7 +7,7 @@ import br.com.saasplatform.backend.model.CustomerModel;
 import br.com.saasplatform.backend.repository.CustomerRepository;
 
 @RestController
-@RequestMapping("/model")
+@RequestMapping("/customers")
 public class CustomerController {
 
     private final CustomerRepository repository;

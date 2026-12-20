@@ -5,6 +5,7 @@ import java.util.List;
 
 import br.com.saasplatform.backend.model.CustomerModel;
 import br.com.saasplatform.backend.repository.CustomerRepository;
+import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/customers")
@@ -22,7 +23,7 @@ public class CustomerController {
     }
 
     @PostMapping
-    public CustomerModel create(@RequestBody CustomerModel customer) {
+    public CustomerModel create(@Valid @RequestBody CustomerModel customer) {
         return repository.save(customer);
     }
 }
